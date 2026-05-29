@@ -4,9 +4,10 @@ on:
   push:
     branches:
       - master
+      - main
 
 env:
-  IMAGE_NAME: ghcr.io/vishnyakov06/kubsu-app/app
+  IMAGE_NAME: ghcr.io/vilkafad/kubsu-app/app
 
 jobs:
   build-test-push:
@@ -51,4 +52,3 @@ jobs:
 
       - name: Push image to GHCR
         run: docker push $IMAGE_NAME:latest
-
